@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://souvikdey.me">
-    <img src="./assets/hero.svg?v=12" width="100%" alt="Hi, I'm Souvik Dey — CSE (AI &amp; ML) at Haldia Institute of Technology. Building intelligent software and real-world systems." />
+    <img src="./assets/hero.gif" width="100%" alt="Hi, I'm Souvik Dey — CSE (AI &amp; ML) at Haldia Institute of Technology. Building intelligent software and real-world systems." />
   </a>
 </p>
 
