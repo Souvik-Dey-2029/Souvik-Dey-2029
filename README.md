@@ -4,11 +4,25 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Souvik-Dey-2029" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=Souvik-Dey-2029" alt="Live Profile Views" />
-  </a>
-</p>
+<table width="100%" border="0" cellspacing="4" cellpadding="0">
+  <tr>
+    <td width="44%" align="left" valign="middle">
+      <a href="https://souvikdey.me">
+        <img src="./assets/sections/telemetry-left.png" width="100%" alt="SD-2029 // Public Profile — Visitor Telemetry: Signal Detected" />
+      </a>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://souvikdey.me">
+        <img src="https://komarev.com/ghpvc/?username=Souvik-Dey-2029&label=TOTAL+PROFILE+VIEWS&color=247BFF&style=for-the-badge" height="44" alt="Total Profile Views — Live Counter" />
+      </a>
+    </td>
+    <td width="24%" align="right" valign="middle">
+      <a href="https://souvikdey.me">
+        <img src="./assets/sections/telemetry-right.png" width="100%" alt="Portfolio Uplink — Explore" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://souvikdey.me">
