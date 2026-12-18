@@ -1,0 +1,46 @@
+name: Update Live GitHub Stats
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Bust GitHub camo cache for live stats cards
+        run: |
+          STAMP=$(date -u +'%Y%m%d%H')
+          python3 -c "
+          import re
+          with open('README.md', 'r', encoding='utf-8') as f:
+              content = f.read()
+
+          targets = [
+              r'(https://github-profile-summary-cards\.vercel\.app/api/cards/stats\?username=Souvik-Dey-2029&theme=solarized)(?:&v=\d+)?',
+              r'(https://streak-stats\.demolab\.com\?user=Souvik-Dey-2029&[^\"\s]+?)(?:&v=\d+)?(?=\")',
+              r'(https://github-profile-summary-cards\.vercel\.app/api/cards/most-commit-language\?username=Souvik-Dey-2029&theme=solarized)(?:&v=\d+)?',
+          ]
+          for pat in targets:
+              content = re.sub(pat, r'\1&v=${STAMP}', content)
+
+          with open('README.md', 'w', encoding='utf-8') as f:
+              f.write(content)
+          "
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: refresh live GitHub stats cache"
+            git push
+          fi
