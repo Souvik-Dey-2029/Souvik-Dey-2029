@@ -86,16 +86,16 @@
 <table width="100%" border="0" cellspacing="6" cellpadding="0">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Souvik-Dey-2029&theme=solarized&v=2026121903" width="100%" alt="Souvik Dey Live GitHub Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Souvik-Dey-2029&theme=solarized&v=2026121911" width="100%" alt="Souvik Dey Live GitHub Stats" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=Souvik-Dey-2029&background=FFF9EE&border=171717&stroke=171717&ring=FFB000&fire=E85D3F&currStreakLabel=171717&currStreakNum=171717&sideNums=171717&sideLabels=536273&dates=536273&v=2026121903" width="100%" alt="Souvik Dey Live GitHub Streak Stats" />
+      <img src="https://streak-stats.demolab.com?user=Souvik-Dey-2029&background=FFF9EE&border=171717&stroke=171717&ring=FFB000&fire=E85D3F&currStreakLabel=171717&currStreakNum=171717&sideNums=171717&sideLabels=536273&dates=536273&v=2026121911" width="100%" alt="Souvik Dey Live GitHub Streak Stats" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Souvik-Dey-2029&theme=solarized&v=2026121903" width="54%" alt="Souvik Dey Live Top Languages Breakdown" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Souvik-Dey-2029&theme=solarized&v=2026121911" width="54%" alt="Souvik Dey Live Top Languages Breakdown" />
 </p>
 
 <img src="./assets/connect.svg?v=12" width="100%" alt="Let's build something great. Connect on LinkedIn, explore portfolio, browse projects, or send an email." />
